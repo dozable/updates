@@ -1,6 +1,17 @@
 {
   "entries": [
     {
+      "archive": "https://github.com/dozable/dozable/releases/download/v0.60.21/doz-0.60.21-macos-arm64.tar.gz",
+      "build": 168,
+      "channel": "canary",
+      "date": "2026-12-02",
+      "notes": "https://updates.dozable.com/v1/notes/0.60.21.html",
+      "sha256": "f86d953ed8d0316bc1a805384895e4e168199f93e7f6f9f1e9f8195dfb4d6564",
+      "signature": "a0k+osDexxJMeNaegVYZl+wFNq8w6SIQnwcX1VqvY/RjxtBGuRMZiGsSi9BeHR1tsQ8L5IbA/t78IPSZvG0ODw==",
+      "size": 38026767,
+      "version": "0.60.21"
+    },
+    {
       "archive": "https://github.com/dozable/dozable/releases/download/v0.60.20/doz-0.60.20-macos-arm64.tar.gz",
       "build": 167,
       "channel": "canary",
