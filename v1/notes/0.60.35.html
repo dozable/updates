@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.35</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.35</h1>
+<h1>doz 0.60.35</h1>
+<p>A fenced session or worker on this Mac can now run Chrome and Chromium, for browser tests and screenshots, when it is started with <code>--chrome</code> (<code>doz run @mac --chrome …</code>, <code>doz worker add … --chrome</code>). Without it, Chrome stops at its start inside the fence. <code>--chrome</code> opens only what Chrome needs to start: LaunchServices&#x27; check-in, its power notifications and Chromium&#x27;s own services. It also lets the session read the browsers that Playwright and Puppeteer download. Opening an app stays refused, so nothing it starts runs outside the fence. Chrome&#x27;s own sandbox cannot run inside the fence, so start it with <code>--no-sandbox</code> (Playwright already does). A browser kept elsewhere in your home needs <code>doz config set mac.fence_read .cache/NAME</code>. The session records the choice and keeps it when restarted, and shows it as &quot;fenced · Chrome&quot;.</p>
+</body></html>
