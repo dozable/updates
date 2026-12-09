@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.45</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.45</h1>
+<h1>doz 0.60.45</h1>
+<p>New: <code>doz hold</code> runs a program in a Dozable session for the folder you are in (or <code>--in DIR</code>), so it keeps running when your terminal closes, and the same command brings you back to it. <code>doz hold</code> holds your shell, <code>doz hold claude</code> Claude Code (named after its session), <code>doz hold NAME -- CMD</code> any program, in a session named after the folder (<code>my-app</code>, <code>my-app-claude</code>, <code>my-app-web</code>); <code>--keep</code> restarts it when it exits, <code>-d</code> starts it without attaching, <code>--watch</code> attaches read-only, <code>--list</code> shows the folder&#x27;s sessions and who made each. A held session runs as you, with no fence, unless <code>--fenced</code> or the setting <code>hold.fence</code> says otherwise; <code>doz hold</code> never joins a session it did not make. <code>doz unhold [NAME]</code> ends a held session and releases it, and in the Ctrl-] menu <code>q</code> quits: for a held session it ends it and releases it (unhold), for any other it ends it, and either way the terminal goes back to your shell. The terminal frame — the bottom row that says which session you are in — is now on by default for every attach: <code>--no-frame</code> turns it off for one, <code>doz config set ui.terminal_frame off</code> for good.</p>
+</body></html>
