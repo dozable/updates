@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.51</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.51</h1>
+<h1>doz 0.60.51</h1>
+<p>Faster CI; the app&#x27;s behaviour is unchanged except one wait.</p>
+<ul>
+<li>The web asset compiler uses <code>NSRegularExpression</code> for its checks over the bundled editor, so <code>make web-assets</code> and</li>
+</ul>
+<p>the tests that run it are about three times faster. Its output is byte-identical.</p>
+<ul>
+<li>A workspace whose manager is not Claude Code (the stub agent, another vendor&#x27;s program) no longer waits 20 seconds</li>
+</ul>
+<p>at start for a Claude Code record that never comes, and no longer reports that Claude Code did not record itself.</p>
+<ul>
+<li>CI: the audit runs in its own job beside the tests, each test shard checks shard coverage from the test list it</li>
+</ul>
+<p>already makes, the tests compile the asset compiler once, and three tests no longer sit out fixed timeouts. The seven slowest suites went from 640 s to about 140 s.</p>
+</body></html>
