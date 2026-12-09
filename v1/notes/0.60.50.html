@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.50</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.50</h1>
+<h1>doz 0.60.50</h1>
+<p>CI and release tooling only; the app is unchanged.</p>
+<ul>
+<li><strong>Main builds green again.</strong> The &quot;Release flavours&quot; job on pushes to main keeps the pinned deckhold toolchain in a</li>
+</ul>
+<p>folder beside the checkout, kept across runs, and fetches it when missing. It had failed on every push since 8 December because the checkout&#x27;s clean deleted <code>.tools</code> (835.B1, #737).</p>
+<ul>
+<li><strong>Ship on green.</strong> The changelog prose is written when a feature is claimed (<code>changes/NNN-*/NNN.PROSE.md</code>) and</li>
+</ul>
+<p><code>Scripts/ship</code> reads it by default, so a ship can start as soon as the PR opens and finish when CI is green.</p>
+</body></html>
