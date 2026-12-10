@@ -3,7 +3,7 @@
     {
       "archive": "https://github.com/dozable/dozable/releases/download/v0.60.55/doz-0.60.55-macos-arm64.tar.gz",
       "build": 198,
-      "channel": "canary",
+      "channel": "stable",
       "date": "2026-12-10",
       "notes": "https://updates.dozable.com/v1/notes/0.60.55.html",
       "sha256": "d0d53bcd1fb994bb9cfd866b1486e43e784d334fed9e59e58b80f93bccc30d6b",
