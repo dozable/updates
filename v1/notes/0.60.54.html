@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.54</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.54</h1>
+<h1>doz 0.60.54</h1>
+<ul>
+<li><strong>A new default session frame: <code>neutral</code>.</strong> A dark grey bar with Dozable&#x27;s information right-aligned, and a thin</li>
+</ul>
+<p>line above it when the terminal has 20 rows or more (one line from 10 to 19, none below). Colour only where it means something: amber when a key is ignored while watching (the line above the warning lights up for 3 seconds) or when you watch a bigger session, red for a crash. With 16 colours there is no bar. Anyone who chose a theme keeps it.</p>
+<ul>
+<li><strong>The theme picker shows each theme&#x27;s colours</strong>: three chips per theme (in control, watching, a key ignored),</li>
+</ul>
+<p><code>neutral</code> first.</p>
+<ul>
+<li><strong>The frame stays when the program ends</strong>, saying &quot;ended&quot; or &quot;crashed&quot; with its exit code under the not-running</li>
+</ul>
+<p>panel, in every theme. A click on either frame row opens the menu.</p>
+<ul>
+<li><strong>Fixed:</strong> the disconnect screen&#x27;s animated wordmark no longer flickers (each frame is drawn over the last, as one</li>
+</ul>
+<p>synchronised update); 256-colour terminals show the frame&#x27;s greys as greys (they came out black); the bar themes reach the last column.</p>
+<ul>
+<li><strong><code>doz daemon stop</code> stays stopped</strong> (#741): an open <code>doz attach</code> no longer starts a new daemon while one is</li>
+</ul>
+<p>stopping, and a stop is respected by reconnecting clients until a command of yours starts the daemon again; a crash is still recovered. Stop also finds a daemon that has not yet taken the store.</p>
+<ul>
+<li><strong><code>doz daemon status</code> only looks</strong> (#742): it never starts a daemon, and says &quot;starting&quot; or &quot;stopping&quot; while one is</li>
+</ul>
+<p>changing over.</p>
+</body></html>
