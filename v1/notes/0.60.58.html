@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.58</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.58</h1>
+<h1>doz 0.60.58</h1>
+<p>Leaving an attach is clean in JetBrains&#x27; terminal.</p>
+<h3>Fixed</h3>
+<ul>
+<li>Quitting or leaving <code>doz attach</code> in JetBrains&#x27; terminal no longer freezes the screen until a key is pressed, and the shell&#x27;s prompt no longer shows a stray <code>[?2004l</code> afterwards. Dozable ended &quot;synchronized output&quot; on every way out, even when the session had not started it, and that terminal stalls on such an end; it is now sent only when the session left it on.</li>
+<li>Quitting from the Ctrl-] menu no longer turns the program&#x27;s mouse reporting back on for a moment before the terminal is put back, so a mouse move at that moment can&#x27;t reach your shell as text.</li>
+</ul>
+</body></html>
