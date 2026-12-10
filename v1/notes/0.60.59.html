@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.59</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.59</h1>
+<h1>doz 0.60.59</h1>
+<p>Google&#x27;s Antigravity CLI (<code>agy</code>) is a known agent on this Mac, and agent programs now plug into Dozable through one adapter per vendor.</p>
+<h3>Added</h3>
+<ul>
+<li><code>doz hold agy</code> (or <code>antigravity</code>) starts Antigravity with permissions bypassed and its own terminal sandbox off, marked as bypassed wherever it shows. Its folder is trusted for that session only (the <code>agent.pre_trust</code> setting, on by default); nothing is written to agy&#x27;s own settings.</li>
+<li>Antigravity&#x27;s state (working, idle, done, failed, blocked) shows in Dozable: the AGENT column, <code>doz sessions wait</code> and the dashboard. A terminal attached to it no longer shows agy&#x27;s status codes as stray text.</li>
+<li><code>doz sessions restart</code> continues agy&#x27;s conversation (its folder&#x27;s newest, or the <code>--conversation ID</code> it was started with). When another agy session runs in the same folder it starts fresh and says why.</li>
+<li><code>doz sessions answer … trust</code> answers agy&#x27;s &quot;Trust this folder?&quot; when pre-trust is off.</li>
+<li><code>doz guide agy</code> and <code>doz search antigravity</code> say how to run it.</li>
+<li>Colour pixel icons for Claude Code and Antigravity in the icon registry, beside their letter icons.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>Every agent-specific behaviour on this Mac (what <code>doz hold</code> runs, its environment, restart, folder trust, answers, status codes) goes through a vendor adapter: Claude Code, Codex and Antigravity today. Claude Code behaves exactly as before. <code>agent.pre_trust</code> now covers every vendor.</li>
+</ul>
+</body></html>
