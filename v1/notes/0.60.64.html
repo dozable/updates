@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.64</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.64</h1>
+<h1>doz 0.60.64</h1>
+<p>Hand a running session to another agent in one copy, and see where a session works.</p>
+<h3>Added</h3>
+<ul>
+<li><strong>Copy a reference to a session.</strong> In an attached terminal, Ctrl-] then <strong>y</strong> offers five copies: a paragraph for another AI agent (how to read the session&#x27;s screen, type into it, wait for its turn and watch it), those commands alone, an attach command, the session&#x27;s name (<code>@mac/claude</code>), and its folder. Clicking the session&#x27;s name in the frame opens the same choices; Option- or Shift-click copies the agent paragraph at once where your terminal passes that click.</li>
+<li><code>doz sessions ref PLACE SESSION [--as agent|commands|attach|name|folder] [--copy] [--json]</code> gives the same texts from a script. On this Mac <code>--copy</code> uses the clipboard; over ssh or inside a session it goes through your terminal&#x27;s clipboard (if it allows it). A copy never carries a command line, an environment value, a secret or a link.</li>
+<li>The frame shows the session&#x27;s folder after its name, e.g. <code>claude · @mac · ~/code/app</code>, following a shell that changes folder. It is the first piece to go when the terminal narrows.</li>
+</ul>
+</body></html>
