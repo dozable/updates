@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.67</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.67</h1>
+<h1>doz 0.60.67</h1>
+<p>Ctrl-Z in a held agent no longer leaves it stuck: Dozable continues it for you, and <code>doz sessions fg</code> or Ctrl-] z continues one any time.</p>
+<h3>Fixed</h3>
+<ul>
+<li><strong>Ctrl-Z in a held session.</strong> A program Dozable holds has no shell above it, so nothing could give it the <code>fg</code> it asks for after Ctrl-Z — Claude Code said &quot;Run <code>fg</code> to bring Claude Code back&quot; and waited for ever. Now, about a second after your Ctrl-Z, when the program says it is suspended and asks for <code>fg</code>, Dozable continues it: it redraws by itself and the frame says it was continued. Nothing is typed into it. A program that uses Ctrl-Z for something else (agy&#x27;s undo, vim) and a held login shell&#x27;s own job control behave exactly as before.</li>
+</ul>
+<h3>Added</h3>
+<ul>
+<li><strong><code>doz sessions fg PLACE SESSION</code></strong> and <strong>Ctrl-] z</strong> continue a suspended or stopped program at any time — what a shell&#x27;s <code>fg</code> would do. A fenced session stopped for a git config change is never continued this way: that stays <code>doz sessions resume @mac SESSION</code>&#x27;s.</li>
+</ul>
+</body></html>
