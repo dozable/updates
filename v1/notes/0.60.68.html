@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.68</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.68</h1>
+<h1>doz 0.60.68</h1>
+<p>An agent held by <code>doz hold</code> can now reach the app whose terminal you started it from.</p>
+<h3>Added</h3>
+<ul>
+<li><strong>A terminal&#x27;s handoff (<code>doz hold claude|agy</code> in an app&#x27;s terminal).</strong> A terminal that sets <code>AGENT_HOST_HANDOFF</code> (an executable of yours) is asked what a held agent needs from its app: its environment, a PATH folder, a briefing, <code>--model</code>. Dozable checks the answer whole and gives the agent the variables, the folder and, for Claude Code, the briefing in its one <code>--append-system-prompt</code>. A fenced session never takes a handoff, and <code>mac.terminal_handoff off</code> turns it off. If anything fails, the agent starts exactly as before and Dozable says so.</li>
+<li><strong>It follows you.</strong> Attaching from another such terminal connects the agent there; <strong>Ctrl-] r</strong> restarts it connected to the terminal you are in.</li>
+<li>A session&#x27;s record keeps only who handed over and the variables&#x27; names, never a value. A daemon older than this starts the agent without the handoff and says so.</li>
+</ul>
+</body></html>
