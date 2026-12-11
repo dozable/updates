@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.65</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.65</h1>
+<h1>doz 0.60.65</h1>
+<p>Know at a glance when an agent needs you: working, waiting on you, your turn or idle, the same in your terminal, <code>doz sessions</code> and the dashboard.</p>
+<h3>Added</h3>
+<ul>
+<li><strong>What the agent needs from you.</strong> Dozable reads the status Claude Code and Antigravity report and settles it into four states: <strong>working</strong>, <strong>waiting on you</strong> (a permission, a question or a sign-in), <strong>your turn</strong> (it finished and you have not looked yet; &quot;stopped with an error&quot; in red when it failed) and <strong>idle</strong>. Short blips never show: a prompt counts as waiting after half a second, a sign-in after four (never in a session&#x27;s first five, so agy&#x27;s start-up sign-in check stays quiet). &quot;Your turn&quot; clears when you attach, type, focus the terminal or open the session in the dashboard; an agent sending text with <code>doz sessions send</code> does not count.</li>
+<li><strong>In the terminal bar:</strong> &quot;◆ waiting on you&quot; flashes for ten seconds, then stays lit; &quot;◇ your turn&quot;; &quot;⠋ working&quot; with a slow spinner; &quot;+N waiting&quot; when other sessions wait on you. Each theme draws them its own way (an amber block on the bar themes). With <code>ui.motion reduced</code> nothing moves. Your terminal&#x27;s title starts with &quot;● waiting&quot; while it waits (<code>ui.attention_title</code>, on); one bell (<code>ui.attention_bell</code>) and one terminal notification (<code>ui.attention_notify</code>) are there to turn on.</li>
+<li><strong>In the Ctrl-] menu:</strong> the header says what the agent needs from you; the theme chooser previews every theme with your session&#x27;s real bar, and ← / → show each state; <strong>Shift-Q</strong> quits with no question (q still asks).</li>
+<li><strong>In <code>doz sessions</code>:</strong> an ATTENTION column, <code>attention: waiting on you (question) for 2m</code> in <code>doz sessions status</code>, and <code>doz sessions wait --until waiting</code> or <code>--until your-turn</code>.</li>
+<li><strong>In the dashboard:</strong> the session&#x27;s chip pulses while it waits on you, the tab title counts &quot;(2) waiting · Dozable&quot;, the sidebar says &quot;2 waiting on you&quot; and takes you to the one that has waited longest, and <code>ui.desktop_notifications</code> adds a desktop notification when the dashboard&#x27;s tab is hidden.</li>
+</ul>
+<h3>Changed</h3>
+<ul>
+<li>A finished turn&#x27;s status message is no longer repeated as a status line. Antigravity&#x27;s carries its whole answer, which already shows on the screen; the chip, the &quot;is done&quot; notice and <code>--json</code> now leave it out.</li>
+</ul>
+</body></html>
