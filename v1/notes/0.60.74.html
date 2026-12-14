@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.74</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.74</h1>
+<h1>doz 0.60.74</h1>
+<p>The daemon no longer leaks memory while fenced sessions run: the reader of the Mac&#x27;s sandbox log kept every line it read (about 18 KB each, several a second, from any program&#x27;s refusals), and on the test Mac the daemon had grown to 14 GB in under three days. It now asks the log for its own fence&#x27;s lines only and frees each one. Most of its idle CPU is gone too: dates are no longer parsed with a new formatter each (ICU&#x27;s lock), an attached terminal&#x27;s frame asks for its own session instead of every session every 5 s, and the list of this Mac&#x27;s sessions is read from disk once until it changes — on a scratch store the daemon&#x27;s CPU with four attached terminals fell from 4.7% of a core to 0.6%. Deckosaurus asks for held sessions&#x27; status without the version check each time.</p>
+</body></html>
