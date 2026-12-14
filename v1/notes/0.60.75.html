@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.75</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.75</h1>
+<h1>doz 0.60.75</h1>
+<p><code>doz sessions watch @mac --json</code> pushes this Mac&#x27;s sessions&#x27; status as it changes — a snapshot first, then one JSON line per change, and nothing while nothing changes — instead of a client asking for the whole list every few seconds. The daemon works the status out once per change for every watcher, and the watch never starts a daemon, reconnects by itself across restarts and upgrades, and ends with the app that started it; its lines are a public, versioned format. Deckosaurus now runs one watch per host for the whole app in place of a <code>doz sessions ls</code> every 4 seconds per board, and falls back to polling an older doz. On a test store a state change reached Deckosaurus in about 12 ms, and the watch cost the daemon nothing measurable.</p>
+</body></html>
