@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.84</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.84</h1>
+<h1>doz 0.60.84</h1>
+<p>The manual has a new section, &quot;From another computer: ssh&quot;, on the terminals and sessions page. It explains how to attach to sessions on a Mac from another computer: <code>ssh -t MAC doz a</code> opens the session picker there, and <code>doz attach</code> and <code>doz hold --in</code> work the same way, for sessions on the Mac and in sandboxes. It covers why <code>-t</code> is needed, leaving with Ctrl-] Ctrl-], and turning on Remote Login. When ssh says <code>command not found: doz</code>, the cause is that ssh starts a zsh that is not a login shell and so never reads <code>~/.zprofile</code>; the fix is one line in <code>~/.zshenv</code> on the Mac you connect to, <code>eval &quot;$(/opt/homebrew/bin/brew shellenv)&quot;</code>. The section also says to attach to a daemon that the Mac&#x27;s own login started, so that your Keychain stays reachable, and covers reaching the Mac from away from home (Tailscale, <code>mosh</code>) and the dashboard as the alternative in a browser.</p>
+</body></html>
