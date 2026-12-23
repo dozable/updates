@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.86</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.86</h1>
+<h1>doz 0.60.86</h1>
+<p>A session started with <code>doz hold claude</code> in a plain terminal had no handoff, so attaching it later from a terminal that hands off (a Deckosaurus deck terminal) only printed &quot;started without this terminal&#x27;s handoff — Ctrl-] r restarts it connected&quot; and never told the app the agent&#x27;s process: the tab lost its agent icon and Deckosaurus could not show its own &quot;started without this deck&#x27;s handoff&quot; warning. Now that attach also connects the session to the terminal, once, so the app sees the agent; the hint still prints, and nothing reaches the running agent. The attach does not make the session look handed off: the next attach prints the hint again, and Ctrl-] r still restarts the agent with this terminal&#x27;s handoff. <code>doz sessions ls --json</code> and <code>doz sessions watch</code> rows carry a new field, <code>startedWithHandoff</code>, true only when the running program was started or restarted with a handoff (additive; the watch wire stays version 1).</p>
+</body></html>
