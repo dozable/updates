@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.87</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.87</h1>
+<h1>doz 0.60.87</h1>
+<p><code>doz hold</code> has a new flag, <code>--restart-connected</code>, for an app&#x27;s terminal that hands its details to the programs it starts (a Deckosaurus deck terminal). Run there, <code>doz hold claude --restart-connected</code> restarts a session that started without that terminal&#x27;s handoff into it, and its conversation continues, then attaches: what Ctrl-] r does, without the menu. When there is nothing to restart, because the terminal hands nothing off, the session is fenced, its program takes no handoff or it already started with one, it attaches as plain <code>doz hold</code> does and says why in one line; with no session it starts one. With <code>-d</code> or <code>--json</code> it answers <code>restarted</code> and a <code>note</code>. <code>doz hold --list --json</code> rows now carry <code>startedWithHandoff</code>, the field <code>doz sessions ls --json</code> has, so an app can offer the restart before attaching.</p>
+</body></html>
