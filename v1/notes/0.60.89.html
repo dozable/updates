@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.89</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.89</h1>
+<h1>doz 0.60.89</h1>
+<p>The daemon answers a ping in a few milliseconds again, where it could take several seconds on a Mac with many sessions from earlier logins, and pings no longer queue one behind another: fifteen terminals attaching at once (a Deckosaurus window restoring its held tabs) take about as long as one. The ping had asked launchd about the login once for every session record from another login, one after another; it now looks once, keeps the answer and refreshes it in the background, and every other part of the ping is cheap. Running <code>launchctl</code> from the daemon is also about ten times faster, because a finished process is no longer waited on. Pings that arrive together share one look, each part has a deadline, and a part that misses it shows its last answer and is named in <code>doz daemon status</code>, which now also reports how long each part took. The &quot;another build of doz runs the daemon&quot; note every command prints after an upgrade uses a lighter ping and keeps working with the previous release&#x27;s daemon. No setting changed.</p>
+</body></html>
