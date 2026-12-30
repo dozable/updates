@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>doz 0.60.92</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.55 -apple-system,system-ui,sans-serif;max-width:46rem;margin:2rem auto;padding:0 1rem}code,pre{font:14px ui-monospace,Menlo,monospace}pre{overflow:auto;padding:.75rem;border-radius:6px;background:color-mix(in srgb,currentColor 8%,transparent)}</style>
+</head><body>
+<h1>doz 0.60.92</h1>
+<h1>doz 0.60.92</h1>
+<p>After an upgrade, a session held on this Mac keeps running the doz it started with until it restarts, and an open terminal keeps its old <code>doz attach</code> until it attaches again. Dozable now says so. The frame&#x27;s bottom row shows an amber <code>↻</code> beside the mouse mark (a click opens the Ctrl-] menu at the restart question), the Ctrl-] menu says which doz the session runs and that <code>r</code> restarts it on the current one with its conversation continuing, <code>doz sessions ls</code> marks it &quot;on an older doz&quot; (and <code>--json</code> carries a <code>holder</code> object), <code>doz attach</code> prints a note before it takes the terminal, and This Mac in the dashboard shows an &quot;↻ older doz&quot; chip that opens the usual Restart. A terminal whose own attach is older is told to detach and attach again. <code>doz sessions restart @mac --outdated</code> restarts every such session onto the running doz, one at a time, each continuing its conversation; it never restarts one that is working, asks a question, holds text you have not sent or reports no state (a shell) — those are listed with why — and a kept session stays kept, a fenced one fenced. <code>--dry-run</code> shows the plan; the run is the daemon&#x27;s, so stopping the command does not stop it. <code>doz daemon restart</code> and <code>doz doctor</code> say how many sessions still run an older doz.</p>
+</body></html>
